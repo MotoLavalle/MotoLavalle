@@ -1,0 +1,254 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header { 
+    text-align: center;
+    padding: 120px 20px;
+   background-image: 
+   url("imagenes/IMG_6893.jpg");
+   background-size: cover;
+   background-position: center;  
+   background-repeat: no-repeat; 
+
+}
+h1 { 
+    font-size: 50px; 
+    margin-bottom: 10px;
+}
+button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+
+#productos {
+    padding: 40px; 
+}
+
+#productos div {
+    background: #222;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+} 
+.producto {
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+    margin-bottom: 20px;
+} 
+.producto img {
+    width: 150px; 
+    height: 150px; 
+    object-fit: contain;
+} 
+.info-producto {
+    display: flex; 
+    flex-direction: column;
+} 
+.buscador {
+    display: flex !important;
+    width: 400px !important;
+    height: 50px !important;
+    margin: 20px auto !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    transform: none !important;
+    z-index: 9999 !important;
+}
+
+.buscador input {
+    display: block !important;
+    flex: 1 !important;
+    height: 50px !important;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.buscador button {
+    display: block !important;
+    width: 90px !important;
+    height: 50px !important;
+    background: red !important;
+    color: white !important;
+    border: none !important;
+}
+#productos {
+    margin-top: 60px;
+}
+
+.producto {
+    margin-top: 60px;
+}  
+.carrito-icono {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+#contador-carrito {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 8px;
+    font-size: 14px;
+}
+
+#carrito {
+    display: none;
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    z-index: 9998;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.item-carrito button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.agregar-carrito {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.agregar-carrito:hover {
+    background-color: darkred;
+}
+
+#vaciar-carrito,
+#realizar-pedido {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#vaciar-carrito {
+    background-color: #555;
+    color: white;
+}
+
+#realizar-pedido {
+    background-color: green;
+    color: white;
+} 
+.boton-carrito {
+    position: fixed;
+    top: 20px; /* más abajo */
+    right: 20px;
+
+    padding: 12px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+
+    z-index: 9999;
+}
+#fondo-carrito {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 9998;
+}
+
+#carrito {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+
+    z-index: 9999;
+} 
+#carrito {
+    color: black;
+}
+
+#carrito h2,
+#carrito h3,
+#carrito p,
+#carrito strong,
+#carrito div {
+    color: black;
+}
+
+.item-carrito {
+    color: black;
+    background-color: white;
+} 
+.item-carrito button {
+    color: black;
+    background-color: #ddd;
+} 
+#carrito {
+    position: fixed;
+}
+
+#cerrar-carrito {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background-color: red !important;
+    color: white !important;
+    font-size: 20px !important;
+    padding: 15px 25px !important;
+    border: 3px solid black !important;
+    position: relative !important;
+    z-index: 999999 !important;
+    cursor: pointer !important; 
+} 
+#cerrar-carrito {
+    position: absolute;
+    top: 10px;
+    right: 50px;
+}

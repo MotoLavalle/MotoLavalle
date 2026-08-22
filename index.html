@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto Lavalle</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+
+        <a href="#productos">
+        
+        </a>
+    </header> 
+<div class="buscador">
+    <input type="text" id="busqueda" placeholder="Buscar productos...">
+    <button type="button" onclick="buscarProducto()">Buscar</button>
+</div> 
+<button class="boton-carrito" onclick="mostrarCarrito()">
+    🛒 Carrito (<span id="contador-carrito">0</span>)
+</button>
+    <section id="productos">
+        <h2>Productos</h2>
+        <div class="producto" data-nombre="Aceite Castrol 15W-50" data-precio="22000"> 
+    <img src="imagenes/aceite-castrol 15W-50.jpg" alt="producto">
+
+    <div class="info-productos">
+        <h3>Aceite Castrol 15W-50</h3>
+        <p>Aceite sintetico compatible con motores de cuatro tiempos</p>
+        <p>$22.000</p>
+
+        <button class="agregar-carrito">Agregar al carrito</button>
+    </div>
+</div>
+
+        <div class="producto" data-nombre="Aceite Castrol mineral 20W-50" data-precio="18000"> 
+    <img src="imagenes/aceite_castrol_20W-50.jpg" alt="producto">
+
+    <div class="info-productos">
+        <h3>Aceite Castrol mineral 20W-50</h3>
+        <p>Aceite mineral compatible con motores 4 tiempos</p>
+        <p>$18.000</p>
+
+        <button class="agregar-carrito">Agregar al carrito</button>
+    </div>
+</div>
+          <div class="producto" data-nombre="Aceite mineral Rod YPF 20W-50" data-precio="8000"> 
+    <img src="imagenes/aceite rod.jpg" alt="producto">
+
+    <div class="info-productos">
+        <h3>Aceite mineral Rod YPF 20W-50</h3>
+        <p>Aceite compatible con motores de 4 tiempos</p>
+        <p>$8.000</p>
+
+        <button class="agregar-carrito">Agregar al carrito</button>
+    </div>
+</div>
+       <div class="producto" data-nombre="Aceite mineral Motul 3000 20W-50" data-precio="17000"> 
+    <img src="imagenes/aceite motul 3000.jpg" alt="producto">
+
+    <div class="info-productos">
+        <h3>Aceite mineral Motul 3000 20W-50</h3>
+        <p>Aceite compatible con motores de 4 tiempos</p>
+        <p>$17.000</p>
+
+        <button class="agregar-carrito">Agregar al carrito</button>
+    </div>
+</div>
+    </section> 
+    <div id="fondo-carrito"></div>
+
+<section id="carrito">
+
+    <button class="cerrar-carrito" type="button" onclick="cerrarCarrito()">✖</button>
+
+    <h2>Mi carrito</h2>
+
+    <div id="lista-carrito"></div>
+
+    <h3>Total: $<span id="total-carrito">0</span></h3>
+
+    <button id="vaciar-carrito">Vaciar carrito</button>
+    <button id="realizar-pedido">Realizar pedido</button>
+
+</section>   
+<script type="text/javascript"
+src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+
+<script>
+(function(){
+    emailjs.init({
+        publicKey: "TU_PUBLIC_KEY"
+    });
+})();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
