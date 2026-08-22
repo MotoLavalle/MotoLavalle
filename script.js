@@ -140,12 +140,13 @@ document.getElementById("realizar-pedido").addEventListener("click", function() 
     });
 
     let datosPedido = {
-        pedido: productosTexto,
-        total: "$" + total.toLocaleString("es-AR"),
-        _subject: "🛒 Nuevo pedido - Moto Lavalle"
-    };
+    access_key: "6309244e-ef4c-4817-b79d-3f8f94a8d79e",
+    pedido: productosTexto,
+    total: "$" + total.toLocaleString("es-AR"),
+    _subject: "🛒 Nuevo pedido - Moto Lavalle"
+};
 
-    fetch("https://formsubmit.co/ajax/motolavalle_06@hotmail.com", {
+    fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
